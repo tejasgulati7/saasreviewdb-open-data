@@ -1,0 +1,11 @@
+cff-version: 1.2.0
+message: "If you use this dataset, cite the open-data page and preserve each record's checked date."
+title: "SaaSReviewDB Columbarium Software Evidence Records"
+type: dataset
+authors:
+  - name: "SaaSReviewDB Research"
+version: "2026-08-28"
+date-released: 2026-08-28
+url: "https://saasreviewdb.com/open-data"
+repository-code: "https://github.com/tejasgulati7/saasreviewdb-open-data"
+license: CC-BY-4.0

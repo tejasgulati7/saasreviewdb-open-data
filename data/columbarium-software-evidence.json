@@ -1,0 +1,13 @@
+{
+  "dataset": "SaaSReviewDB Columbarium Software Evidence Records",
+  "version": "2026-08-28",
+  "methodology": "https://saasreviewdb.com/methodology",
+  "comparison": "https://saasreviewdb.com/resources/comparisons/best-columbarium-management-software",
+  "records": [
+    {"product":"MonuNiche","documented_fit":"Shutter design and production handoff","public_price":"$49/month; $129/month; Enterprise custom","evidence_type":"vendor-published","source_url":"https://monuniche.com/","checked_at":"2026-08-28","limitations":"Production formats, portability, security, implementation, and customer evidence not independently verified"},
+    {"product":"CemSites","documented_fit":"Cemetery-wide niche transactions","public_price":"Quote required","evidence_type":"vendor-published","source_url":"https://www.cemsites.com/niche-management-software.html","checked_at":"2026-08-28","limitations":"Pricing and hands-on workflow performance not independently verified"},
+    {"product":"CIMS Professional","documented_fit":"GIS-linked cemetery records","public_price":"Custom proposal","evidence_type":"vendor-published","source_url":"https://www.cimscemeterysoftware.com/products/cims-professional/","checked_at":"2026-08-28","limitations":"Pricing, adoption claim, and hands-on workflow performance not independently verified"},
+    {"product":"PlotBox Vertica","documented_fit":"3D and 360-degree vertical visualization","public_price":"Quote required","evidence_type":"vendor-published","source_url":"https://plotbox.com/vertical-mapping-for-mausolea-and-columbaria","checked_at":"2026-08-28","limitations":"Pricing and hands-on workflow performance not independently verified"},
+    {"product":"Chronicle","documented_fit":"Family-facing niche displays","public_price":"Quote required","evidence_type":"vendor-published","source_url":"https://chronicle.rip/niche-wall-columbarium/","checked_at":"2026-08-28","limitations":"Pricing and hands-on workflow performance not independently verified"}
+  ]
+}
